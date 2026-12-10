@@ -12,9 +12,6 @@ def readInput(filePath):
 
 
 def processButton(button, display):
-    # Placeholder for processing a single button
-    # Implement the logic to simulate the microwave's behavior with the given button
-    # print(f"Processing button: {button}")
     new_display = display
 
     # Button executors
