@@ -1,5 +1,4 @@
 from itertools import product
-import math
 
 input = "input.txt"
 # input = "sample-p1-1.txt"
